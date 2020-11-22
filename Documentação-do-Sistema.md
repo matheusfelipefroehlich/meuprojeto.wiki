@@ -14,7 +14,7 @@
 > Para produtos que não são do tipo serviço poderá ser aplicado um percentual de desconto que será incluso ao valor total do pedido.
 
 ### ITENS DO PEDIDO
-> Esta opção deve trazer todos os itens do pedido
+> Esta opção deve trazer todos os itens do pedido.
 
 ### SAIR DO SISTEMA
 > Ao selecionar esta opção o usuário finaliza o sistema.
